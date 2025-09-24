@@ -1,0 +1,89 @@
+body{
+    width: 80%;
+    max-width: 900pt;
+    margin: auto;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "h h h"
+    "n a a"
+    "f f f"
+    ;
+}
+
+header{
+    background-color: bisque; 
+    grid-area: h;
+}
+
+nav{
+    background-color: brown;
+    grid-area: n;
+}
+
+article{
+    background-color: forestgreen;
+    grid-area: a;
+}
+
+footer{
+    background-color: beige;
+    grid-area: f;
+}
+
+nav ul{
+    padding-left: 0;
+}
+
+nav li{
+    list-style-type: none;
+    background-color: aqua;
+    padding: 5px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+}
+
+nav li:hover{
+    list-style-type: none;
+    background-color: aquamarine;
+}
+
+nav li:hover a{
+    background-color: gray;
+}
+
+@media screen and (max-width:600px) {
+    body{
+        width: 100%;
+    }
+
+    main{
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "n"
+        "a"
+        "f"
+        ;
+    }
+
+    nav ul:{
+        display: grid ;
+    }
+
+    nav li:{
+        margin: 5px;
+    }
+}
+
+/* grides oldal alakítás lépései
+1. Meghatározod a szülőelemet
+2. Elnevezem a gyerekelemeket grid-area-nev
+3. A szülőelem létrehozza a rácsszerkezetet grid-template-colombs: 1fr 1fr 1fr
+4. Elhelyezem a rácson a gyerekeket. */
